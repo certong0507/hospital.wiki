@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/certong0507/hospital/master/doc/patient_dashboard.png)
